@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-11-29
+
+### Changed
+
+- **deps**: bump dependencies
+- **deps**: bump Pi to v1.7.0
+- **deps-dev**: update dependency @alexanderfortin/semantic-release-keep-a-changelog to ^0.5.0 (#67)
+- **deps-dev**: update dependency @biomejs/biome to ^2.6.9 (#81)
+- **deps-ci**: update dependency @semantic-release/github to ^12.0.11 (#83)
+- **deps-ci**: update dependency semantic-release to v26 (#84)
+- **deps-dev**: update npm dev dependencies (#65)
+- **deps-dev**: update PNPM to latest
+- **deps-dev**: update pnpm to v12.14.0 (#80)
+- **deps-dev**: update pnpm to v12.23.0 (#82)
+- **deps-dev**: update vitest monorepo to ^3.2.7 (#66)
+- **deps-dev**: update vitest monorepo to ^5.1.2 (#77)
+- **deps-dev**: update vitest monorepo to v5 (#75)
+
 ## [0.4.0] - 2026-09-25
 
 ### Added
@@ -265,6 +283,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - bump release
 
+[0.4.1]: https://github.com/shaftoe/pi-deepseek-usage/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/shaftoe/pi-deepseek-usage/compare/v0.3.28...v0.4.0
 [0.3.28]: https://github.com/shaftoe/pi-deepseek-usage/compare/v0.3.27...v0.3.28
 [0.3.27]: https://github.com/shaftoe/pi-deepseek-usage/compare/v0.3.26...v0.3.27
