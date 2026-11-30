@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@alexanderfortin/pi-usage-lib':
-        specifier: ^0.2.13
-        version: 0.2.13(@earendil-works/pi-coding-agent@1.7.0(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@7.2.0))(supports-color@7.2.0)(ws@8.23.1))(@earendil-works/pi-tui@1.7.0)
+        specifier: ^0.3.7
+        version: 0.3.7(@earendil-works/pi-coding-agent@1.7.0(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@7.2.0))(supports-color@7.2.0)(ws@8.23.1))(@earendil-works/pi-tui@1.7.0)
       '@earendil-works/pi-coding-agent':
         specifier: ^1.7.0
         version: 1.7.0(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@7.2.0))(supports-color@7.2.0)(ws@8.23.1)
@@ -252,11 +252,12 @@ packages:
   '@actions/io@3.0.2':
     resolution: {integrity: sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==}
 
-  '@alexanderfortin/pi-usage-lib@0.2.13':
-    resolution: {integrity: sha512-0Fd2332IJaIltuEMdHMiT0y/or5xVbxcLCPHsu6TZ6ZhDJjFtaItFCN3pLlV7rohN4uiuh9+psZLQyw8zpoW1g==}
+  '@alexanderfortin/pi-usage-lib@0.3.7':
+    resolution: {integrity: sha512-54hXnO0oEev4SIUk0DIGUQfergBepA0L+KJE5bD3Y6IjVaXB8ewdz4MAd1Yl5EcZ5w3lSOADDf45LCsRc2X2PA==}
+    engines: {node: '>=26.13.0'}
     peerDependencies:
-      '@earendil-works/pi-coding-agent': ^0.87.1
-      '@earendil-works/pi-tui': ^0.87.1
+      '@earendil-works/pi-coding-agent': ^1.7.0
+      '@earendil-works/pi-tui': ^1.7.0
 
   '@alexanderfortin/semantic-release-keep-a-changelog@0.5.1':
     resolution: {integrity: sha512-Ij0xzVQJA62I03GSolyDj5MTTsAKbdCUlVZf3cVghXS4O49TaRr8HobsbC/4Ax6lq0zRCckmW5fPiOtPf7JBUA==}
@@ -2822,7 +2823,7 @@ snapshots:
 
   '@actions/io@3.0.2': {}
 
-  '@alexanderfortin/pi-usage-lib@0.2.13(@earendil-works/pi-coding-agent@1.7.0(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@7.2.0))(supports-color@7.2.0)(ws@8.23.1))(@earendil-works/pi-tui@1.7.0)':
+  '@alexanderfortin/pi-usage-lib@0.3.7(@earendil-works/pi-coding-agent@1.7.0(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@7.2.0))(supports-color@7.2.0)(ws@8.23.1))(@earendil-works/pi-tui@1.7.0)':
     dependencies:
       '@earendil-works/pi-coding-agent': 1.7.0(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@7.2.0))(supports-color@7.2.0)(ws@8.23.1)
       '@earendil-works/pi-tui': 1.7.0
