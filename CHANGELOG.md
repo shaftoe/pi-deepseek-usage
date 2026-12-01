@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.3] - 2026-12-01
+
+### Changed
+
+- **deps-ci**: update dependency @alexanderfortin/semantic-release-keep-a-changelog to ^0.6.4 (#76)
+
+### Fixed
+
+- **deps**: update dependency temporal-polyfill to ^1.0.9 (#79)
+
 ## [0.4.2] - 2026-11-30
 
 ### Fixed
@@ -289,6 +299,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - bump release
 
+[0.4.3]: https://github.com/shaftoe/pi-deepseek-usage/compare/v0.4.2...v0.4.3
 [0.4.2]: https://github.com/shaftoe/pi-deepseek-usage/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/shaftoe/pi-deepseek-usage/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/shaftoe/pi-deepseek-usage/compare/v0.3.28...v0.4.0
