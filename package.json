@@ -29,7 +29,7 @@
     "@alexanderfortin/pi-usage-lib": "^0.3.7",
     "temporal-polyfill": "^1.0.9"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "pnpm": {
     "onlyBuiltDependencies": [
       "@google/genai",
